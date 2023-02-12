@@ -1,4 +1,7 @@
-Here is a list of default styles and their names.
+Here is a list of default styles and their names. These can be updated.
+
+For a full CSS file with these added see [dev/default.css](https://github.com/FAXES/markdownconvert/blob/main/dev/default.css).
+
 ```js
 {
     h1: null,
