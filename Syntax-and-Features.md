@@ -107,7 +107,20 @@ This will use a Unix timestamp in the second or millisecond form to print the ti
 ```
 
 ## HTTP Requests
+*Note the params (`-`) are optional.*
 
+```
+/POST api/endpoint
+Description on this line :)
+
+- PARAM_NAME Param description
+- PARAM_NAME Param description
+
+= {
+    ok: true,
+    data: [1, 2, 3, 4],
+}
+```
 
 
 
