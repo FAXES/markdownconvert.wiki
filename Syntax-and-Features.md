@@ -120,6 +120,7 @@ Description on this line :)
     ok: true,
     data: [1, 2, 3, 4],
 }
+/POST
 ```
 
 
