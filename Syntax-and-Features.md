@@ -106,6 +106,12 @@ This will use a Unix timestamp in the second or millisecond form to print the ti
 <t:1644993793>
 ```
 
+## Colored Text
+*Supports Hex & RGB*
+```md
+[Text]{#000000}
+```
+
 ## HTTP Requests
 *Note the params (`-`) are optional.*
 
