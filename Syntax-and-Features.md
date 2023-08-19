@@ -89,6 +89,12 @@ This is a warning container
 ::: danger
 This is a danger container
 :::
+
+::: primary
+This is a primary container
+:::
+
+
 ```
 
 ## Quotes
