@@ -74,23 +74,23 @@ No language was indicated, so no syntax highlighting.
 
 ## Containers
 ```
-::: info
+:::info
 This is an information container
 :::
 
-::: success
+:::success
 This is a success container
 :::
 
-::: warning
+:::warning
 This is a warning container
 :::
 
-::: danger
+:::danger
 This is a danger container
 :::
 
-::: primary
+:::primary
 This is a primary container
 :::
 ```
