@@ -117,7 +117,13 @@ This will use a Unix timestamp in the second or millisecond form to print the ti
 ```
 
 ## HTTP Requests
-*Note the params (`-`) are optional.*
+These allow all types of standard HTTP request (GET, POST, PUT, PATCH, and DELETE)
+*Params (`-`) are optional.*
+*Results (`= `) are also optional with the below responses support*
+- `= `
+- `2xx= `
+- `3xx= `
+- `3xx= `
 
 ```
 /POST api/endpoint
