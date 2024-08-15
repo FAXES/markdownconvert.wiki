@@ -123,7 +123,8 @@ These allow all types of standard HTTP request (GET, POST, PUT, PATCH, and DELET
 - `= `
 - `2xx= `
 - `3xx= `
-- `3xx= `
+- `4xx= `
+- `5xx= `
 
 ```
 /POST api/endpoint
@@ -136,6 +137,8 @@ Description on this line :)
     ok: true,
     data: [1, 2, 3, 4],
 }
+4xx= Not Authorised
+5xx= Server error
 /POST
 ```
 
